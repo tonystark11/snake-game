@@ -1,0 +1,37 @@
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#222;
+font-family:Arial;
+}
+
+.phone{
+background:#9bbc0f;
+padding:20px;
+border-radius:20px;
+border:8px solid #0f380f;
+text-align:center;
+}
+
+canvas{
+background:#9bbc0f;
+border:5px solid #0f380f;
+}
+
+h2{
+color:#0f380f;
+}
+
+.score{
+font-weight:bold;
+margin-bottom:10px;
+}
+
+button{
+padding:10px 20px;
+margin:10px;
+font-size:16px;
+cursor:pointer;
+}
